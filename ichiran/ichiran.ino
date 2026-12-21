@@ -12,8 +12,8 @@ const int START_SPEED = 120;
 const int NORMAL_SPEED = 100;
 
 const unsigned long START_DURATION = 200;
-const long RANDOM_WAIT_MIN_MS = 5000L;
-const long RANDOM_WAIT_MAX_MS = 20000L;
+const long RANDOM_WAIT_MIN_MS = 2000L;
+const long RANDOM_WAIT_MAX_MS = 8000L;
 
 PwmOut motor(ENABLE_PIN);
 Servo noren;
